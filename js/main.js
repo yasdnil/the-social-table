@@ -38,47 +38,89 @@ function renderEvents() {
 if (eventList) {
     renderEvents();
 }
+
 const themeToggle = document.querySelector("#themeToggle");
 const themeText = document.querySelector("#themeText");
+const root = document.documentElement;
+
+// Apply the selected colour mode
+function applyTheme(theme) {
+    root.setAttribute("data-bs-theme", theme);
+
+    if (themeToggle) {
+        themeText.textContent =
+            theme === "dark" ? "Light mode" : "Dark mode";
+
+        themeToggle.setAttribute("aria-pressed", theme === "dark");
+    }
+}
+
+const savedTheme = localStorage.getItem("theme") || "light";
+applyTheme(savedTheme);
 
 if (themeToggle) {
-
+    // Change and remember the colour mode
     themeToggle.addEventListener("click", () => {
-        const root = document.documentElement;
         const goDark = root.getAttribute("data-bs-theme") !== "dark";
+        const theme = goDark ? "dark" : "light";
 
-        root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
-        themeText.textContent = goDark ? "Light mode" : "Dark mode";
-        themeToggle.setAttribute("aria-pressed", goDark);
+        applyTheme(theme);
+        localStorage.setItem("theme", theme);
     });
 }
+
+
 const saveButtons = document.querySelectorAll(".save-btn");
 const savedCount = document.querySelector("#savedCount");
-let saved = 0;
+
+let savedEvents = JSON.parse(localStorage.getItem("savedEvents")) || [];
+
+// Update the saved events counter
+function updateSavedCount() {
+    if (savedCount) {
+        savedCount.textContent = savedEvents.length;
+    }
+}
+
+// Update the appearance of a save button
+function updateSaveButton(button) {
+    const eventId = Number(button.dataset.id);
+    const event = events.find(item => item.id === eventId);
+    const isSaved = savedEvents.includes(eventId);
+
+    button.classList.toggle("is-saved", isSaved);
+    button.setAttribute("aria-pressed", isSaved);
+
+    if (isSaved) {
+        button.textContent = "♥";
+        button.setAttribute("aria-label", "Remove " + event.title);
+    } else {
+        button.innerHTML = '<img src="images/heart.png" alt="">';
+        button.setAttribute("aria-label", "Save " + event.title);
+    }
+}
 
 for (const button of saveButtons) {
+    updateSaveButton(button);
 
+    // Save or remove the selected event
     button.addEventListener("click", () => {
-        const isSaved = button.classList.toggle("is-saved");
-
-        button.setAttribute("aria-pressed", isSaved);
-
         const eventId = Number(button.dataset.id);
-        const event = events.find(item => item.id === eventId);
 
-        if (isSaved) {
-            saved = saved + 1;
-            button.textContent = "♥";
-            button.setAttribute("aria-label", "Remove " + event.title);
+        if (savedEvents.includes(eventId)) {
+            savedEvents = savedEvents.filter(id => id !== eventId);
         } else {
-            saved = saved - 1;
-            button.innerHTML = '<img src="images/heart.png" alt="">';
-            button.setAttribute("aria-label", "Save " + event.title);
+            savedEvents.push(eventId);
         }
 
-        savedCount.textContent = saved;
+        localStorage.setItem("savedEvents", JSON.stringify(savedEvents));
+
+        updateSaveButton(button);
+        updateSavedCount();
     });
 }
+
+updateSavedCount();
 
 const eventTitle = document.querySelector("#eventTitle");
 
