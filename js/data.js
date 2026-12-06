@@ -15,7 +15,8 @@ const events = [
         category: "Social Event",
         date: "Sun, Jan 3",
         description: "Bring a friend and paint while sipping tasty wine!",
-        image: "images/Sip.jpg"
+        image: "images/Sip.jpg",
+        location: "Pottery Studio"
     },
     {
         id: 3,
@@ -23,7 +24,8 @@ const events = [
         category: "Competition",
         date: "Tue, Dec 23",
         description: "Get creative while you build a gingerbread masterpiece!",
-        image: "images/House.webp"
+        image: "images/House.webp",
+        location: "Construction Zone"
     },
     {
         id: 4,
@@ -31,7 +33,8 @@ const events = [
         category: "Cooking Class",
         date: "Wed, Jan 6",
         description: "Design and decorate your own mini Cake!",
-        image: "images/Cake.jpg"
+        image: "images/Cake.jpg",
+        location: "C&L Bakery"
     },
     {
         id: 5,
@@ -39,7 +42,8 @@ const events = [
         category: "Cooking Class",
         date: "Tue, Mar 9",
         description: "Learn the culture and technique when making dumplings!",
-        image: "images/Dumpling.jpg"
+        image: "images/Dumpling.jpg",
+        location: "Real Kitchen"
     },
     {
         id: 6,
@@ -47,7 +51,8 @@ const events = [
         category: "Festival",
         date: "Fri, Apr 2",
         description: "Celebrate strawberry season with many fun activities and strawberry desserts.",
-        image: "images/Strawberry.webp"
+        image: "images/Strawberry.webp",
+        location: "Queen's Park"
     },
     {
         id: 7,
@@ -55,7 +60,8 @@ const events = [
         category: "Competition",
         date: "Mon, Feb 8",
         description: "Team up and cook your best dish. Winner wins an award!",
-        image: "images/cook.webp"
+        image: "images/cook.webp",
+        location: "The Social Building"
     },
     {
         id: 8,
@@ -63,7 +69,8 @@ const events = [
         category: "Social Event",
         date: "Sat, Dec 12",
         description: "Whisk, sip, and make new friends! Explore different matcha flavors.",
-        image: "images/Matcha.webp"
+        image: "images/Matcha.webp",
+        location: "C&L Bakery"
     }
     
 ];

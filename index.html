@@ -110,7 +110,18 @@
 
     <section id="events" class="py-4">
         <div class="container-fluid">
-            <h2 class="text-center">Upcoming Culinary Events!</h2>
+            <div class="events-header">
+    <h2>Upcoming Culinary Events!</h2>
+
+    <button type="button" id="savedFilter" aria-pressed="false">
+        Saved (<span id="filterCount">0</span>)
+        <img src="images/heart.png" alt="">
+    </button>
+</div>
+
+<p id="noSaved" class="text-center" hidden>
+    You haven't saved any events yet.
+</p>
             <div id="eventList" class="row g-3"></div>
         </div>
     </section>
