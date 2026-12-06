@@ -163,3 +163,17 @@ if (contactForm) {
         charCount.textContent = "0 / 500 characters";
     });
 }
+const topic = document.querySelector("#topic");
+
+if (contactForm) {
+    const params = new URLSearchParams(window.location.search);
+    const eventId = Number(params.get("id"));
+    const event = events.find(item => item.id === eventId);
+
+    if (event) {
+        topic.value = "registration";
+        message.value = "I would like to register for " + event.title + ".";
+        charCount.textContent =
+            message.value.length + " / 500 characters";
+    }
+}
