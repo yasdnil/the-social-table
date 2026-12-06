@@ -9,7 +9,68 @@
 </head>
 
 <body>
+<nav class="navbar md:navbar-expand bg-1 fg-2" aria-label="Main navigation">
+    <div class="container-fluid">
 
+        <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+            <img src="images/Logo.png" alt="The Social Table logo" width="50">
+            <div>
+                <strong>The Social Table</strong>
+                <small class="d-block">The best culinary experiences</small>
+            </div>
+        </a>
+
+        <button class="btn-icon navbar-toggler" type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+
+        <dialog class="drawer drawer-end" tabindex="-1"
+            id="navbarNav" aria-labelledby="navbarNavLabel">
+
+            <div class="drawer-header">
+                <h2 class="drawer-title h5" id="navbarNavLabel">Menu</h2>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="drawer" aria-label="Close">
+                </button>
+            </div>
+
+            <div class="drawer-body">
+                <ul class="navbar-nav me-auto mb-2">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page"
+                            href="index.html">Explore</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#events">Events</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <button type="button" class="btn-subtle theme-primary"
+                    id="themeToggle" aria-pressed="false">
+                    <img src="images/darkmode.png" alt="" width="20">
+                    <span id="themeText">Dark mode</span>
+                </button>
+
+                <button type="button" class="btn-subtle theme-primary"
+                    id="savedToggle" aria-pressed="false">
+                    Saved (<span id="savedCount">0</span>)
+                    <img src="images/heart.png" alt="" width="20">
+                </button>
+            </div>
+
+        </dialog>
+    </div>
+</nav>
     <main class="container">
         <h1>Discover Culinary Experiences</h1>
         <p>Hands-on classes, tastings, and food events!</p>
