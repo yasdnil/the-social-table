@@ -354,3 +354,38 @@ main p {
 .site-footer p {
     margin: 5px 0;
 }
+
+[data-bs-theme="dark"] {
+    --pink: #482839;
+    --cream: #211B1F;
+    --light-pink: #30232B;
+    --magenta: #D881B5;
+}
+
+[data-bs-theme="dark"] #events {
+    background-color: var(--light-pink);
+}
+
+[data-bs-theme="dark"] .navbar-brand strong,
+[data-bs-theme="dark"] .navbar-brand small,
+[data-bs-theme="dark"] .hero-features p,
+[data-bs-theme="dark"] .event-info h3,
+[data-bs-theme="dark"] .event-info p {
+    color: #FFFFFF;
+}
+
+[data-bs-theme="dark"] .save-btn img {
+    filter: invert(1);
+}
+
+[data-bs-theme="dark"] .event-info a,
+[data-bs-theme="dark"] .navbar-nav .nav-link,
+[data-bs-theme="dark"] #savedToggle,
+[data-bs-theme="dark"] .site-footer {
+    color: #211B1F;
+}
+.save-btn.is-saved {
+    color: var(--magenta);
+    font-size: 24px;
+    line-height: 1;
+}
