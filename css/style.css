@@ -167,3 +167,44 @@ body {
         font-size: 11px;
     }
 }
+.navbar-brand strong {
+    font-family: "Italiana", serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #000000;
+}
+
+.navbar-brand small {
+    font-family: "Itim", cursive;
+    font-size: 16px;
+    font-weight: 400;
+    color: #000000;
+}
+
+.navbar .nav-link,
+.navbar button {
+    font-family: "Itim", cursive;
+    font-weight: 400;
+}
+
+h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-size: 64px;
+    color: #9E296D;
+}
+
+main p {
+    font-family: "Klee One", cursive;
+}
+#events {
+    background-color: #FAE9EF;
+}
+
+#events h2 {
+    font-family: "Klee One", cursive;
+    font-size: 32px;
+    font-weight: 600;
+    color: #9E296D;
+    margin-bottom: 24px;
+}
