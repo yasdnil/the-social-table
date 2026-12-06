@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Details | The Social Table</title>
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Itim&family=Klee+One:wght@400;600&family=Kurale&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<nav class="navbar md:navbar-expand bg-1 fg-2" aria-label="Main navigation">
+    <div class="container-fluid">
+
+        <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+            <img src="images/Logo.png" alt="The Social Table logo" width="50">
+            <div>
+                <strong>The Social Table</strong>
+                <small class="d-block">The best culinary experiences</small>
+            </div>
+        </a>
+
+        <button class="btn-icon navbar-toggler" type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+
+        <dialog class="drawer drawer-end" tabindex="-1"
+            id="navbarNav" aria-labelledby="navbarNavLabel">
+
+            <div class="drawer-header">
+                <h2 class="drawer-title h5" id="navbarNavLabel">Menu</h2>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="drawer" aria-label="Close">
+                </button>
+            </div>
+
+            <div class="drawer-body">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Explore</a>
+                    </li>
+
+                   <li class="nav-item">
+                    <a class="nav-link active" aria-current="location"
+                     href="index.html#events">Events</a>
+                        </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <button type="button" class="btn-subtle theme-primary"
+                    id="themeToggle" aria-pressed="false">
+                    <img src="images/darkmode.png" alt="" width="20">
+                    <span id="themeText">Dark mode</span>
+                </button>
+
+                <button type="button" class="btn-subtle theme-primary"
+                    id="savedToggle" aria-pressed="false">
+                    Saved (<span id="savedCount">0</span>)
+                    <img src="images/heart.png" alt="" width="20">
+                </button>
+            </div>
+
+        </dialog>
+    </div>
+</nav>
+
+<main class="container py-5">
+
+    <a href="index.html#events">← Back to events</a>
+
+    <h1 id="eventTitle" class="mt-4">Event Details</h1>
+    <p id="eventDescription" class="lead"></p>
+
+    <div class="row g-5 mt-3">
+
+        <div class="col-12 md:col-8">
+
+            <img id="detailImage" class="img-fluid detail-image"
+                alt="Culinary event">
+
+            <h2 class="mt-4">About the Event</h2>
+            <p id="eventOverview"></p>
+
+            <p id="moreText" hidden>
+                Meet new people, explore your creativity and enjoy
+                a memorable experience with The Social Table.
+            </p>
+
+            <button id="readMoreBtn" type="button"
+                class="btn-solid theme-primary"
+                aria-expanded="false" aria-controls="moreText">
+                Read more
+            </button>
+
+            <h2 class="mt-5">Frequently Asked Questions</h2>
+
+            <div class="accordion">
+                <details class="accordion-item">
+                    <summary class="accordion-header">
+                        How can I register?
+                    </summary>
+                    <div class="accordion-body">
+                        Visit our contact page to submit a registration inquiry.
+                    </div>
+                </details>
+
+                <details class="accordion-item">
+                    <summary class="accordion-header">
+                        Can I register with a friend?
+                    </summary>
+                    <div class="accordion-body">
+                        Contact us to inquire about group registrations.
+                    </div>
+                </details>
+            </div>
+
+        </div>
+
+        <aside class="col-12 md:col-4">
+            <div class="event-sidebar">
+
+                <h2>Event Information</h2>
+
+                <dl class="event-details-grid">
+                    <dt>Date</dt>
+                    <dd id="detailDate"></dd>
+
+                    <dt>Category</dt>
+                    <dd id="detailCategory"></dd>
+
+                    <dt>Location</dt>
+                    <dd id="detailLocation"></dd>
+                </dl>
+
+                <a id="registerLink" href="contact.html"
+                    class="btn-solid theme-primary">
+                    Register
+                </a>
+
+            </div>
+        </aside>
+
+    </div>
+
+</main>
+
+               
+<footer class="site-footer">
+    <p>Bring everyone together and bond over food!</p>
+    <p>@ The Social Table</p>
+</footer>
+
+<script type="module" src="js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

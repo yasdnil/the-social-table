@@ -6,8 +6,9 @@ const events = [
         category: "Cooking Class",
         date: "Sat, Dec 5",
         description: "Learn how to make fresh pasta dough, while preparing delicious fillings.",
-        image: "images/Ravioli.webp"
-    },
+        image: "images/Ravioli.webp",
+        location: "The Social Building"
+},
     {
         id: 2,
         title: "Sip & Paint Night",
@@ -64,4 +65,5 @@ const events = [
         description: "Whisk, sip, and make new friends! Explore different matcha flavors.",
         image: "images/Matcha.webp"
     }
+    
 ];

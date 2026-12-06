@@ -389,3 +389,32 @@ main p {
     font-size: 24px;
     line-height: 1;
 }
+.detail-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    border-radius: var(--radius);
+}
+
+.event-sidebar {
+    background-color: var(--pink);
+    border-radius: var(--radius);
+    padding: var(--spacing);
+}
+
+.event-sidebar h2 {
+    font-family: "Klee One", cursive;
+    color: var(--magenta);
+    font-size: 24px;
+}
+
+.event-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.event-details-grid dd {
+    margin: 0;
+}
