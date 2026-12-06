@@ -134,3 +134,32 @@ if (readMoreBtn) {
         readMoreBtn.setAttribute("aria-expanded", !moreText.hidden);
     });
 }
+const message = document.querySelector("#message");
+const charCount = document.querySelector("#charCount");
+
+if (message) {
+    // Update the message character counter
+    message.addEventListener("input", () => {
+        charCount.textContent =
+            message.value.length + " / 500 characters";
+    });
+}
+
+const contactForm = document.querySelector("#contactForm");
+
+if (contactForm) {
+    // Display confirmation after form submission
+    contactForm.addEventListener("submit", event => {
+        event.preventDefault();
+
+        const firstName = document.querySelector("#firstName");
+        const confirmBox = document.querySelector("#confirmBox");
+
+        confirmBox.textContent =
+            "Thank you, " + firstName.value +
+            "! Your form has been completed successfully.";
+
+        contactForm.reset();
+        charCount.textContent = "0 / 500 characters";
+    });
+}

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | The Social Table</title>
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Itim&family=Klee+One:wght@400;600&family=Kurale&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<nav class="navbar md:navbar-expand bg-1 fg-2" aria-label="Main navigation">
+    <div class="container-fluid">
+
+        <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+            <img src="images/Logo.png" alt="The Social Table logo" width="50">
+            <div>
+                <strong>The Social Table</strong>
+                <small class="d-block">The best culinary experiences</small>
+            </div>
+        </a>
+
+        <button class="btn-icon navbar-toggler" type="button"
+            data-bs-toggle="drawer"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" aria-hidden="true"></span>
+        </button>
+
+        <dialog class="drawer drawer-end" tabindex="-1"
+            id="navbarNav" aria-labelledby="navbarNavLabel">
+
+            <div class="drawer-header">
+                <h2 class="drawer-title h5" id="navbarNavLabel">Menu</h2>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="drawer" aria-label="Close">
+                </button>
+            </div>
+
+            <div class="drawer-body">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Explore</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#events">Events</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page"
+                  href="contact.html">Contact</a>
+                    </li>
+                </ul>
+
+                <button type="button" class="btn-subtle theme-primary"
+                    id="themeToggle" aria-pressed="false">
+                    <img src="images/darkmode.png" alt="" width="20">
+                    <span id="themeText">Dark mode</span>
+                </button>
+
+                <button type="button" class="btn-subtle theme-primary"
+                    id="savedToggle" aria-pressed="false">
+                    Saved (<span id="savedCount">0</span>)
+                    <img src="images/heart.png" alt="" width="20">
+                </button>
+            </div>
+
+        </dialog>
+    </div>
+</nav>
+
+<main class="container contact-page py-5">
+
+    <h1>Get In Touch</h1>
+    <p class="contact-intro">
+        Have any questions, suggestions, or would like to partner together?
+    </p>
+
+    <div class="row g-5">
+
+        <div class="col-12 md:col-6">
+            <section class="contact-box">
+
+                <h2>Send us a message!</h2>
+
+                <form id="contactForm">
+
+                    <div class="row g-3">
+                        <div class="col-12 md:col-6">
+                            <div class="form-field">
+                                <label for="firstName" class="form-label">
+                                    First Name
+                                </label>
+                                <input type="text" class="form-control"
+                                    id="firstName" required>
+                            </div>
+                        </div>
+
+                        <div class="col-12 md:col-6">
+                            <div class="form-field">
+                                <label for="lastName" class="form-label">
+                                    Last Name
+                                </label>
+                                <input type="text" class="form-control"
+                                    id="lastName" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-field mt-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" class="form-control"
+                            id="email" required>
+                    </div>
+
+                    <div class="form-field mt-3">
+                        <label for="topic" class="form-label">Topic</label>
+                        <select id="topic" class="form-control" required>
+                            <option value="">Select a topic</option>
+                            <option value="registration">Event Registration</option>
+                            <option value="question">General Question</option>
+                            <option value="suggestion">Suggestion</option>
+                            <option value="partnership">Partnership</option>
+                        </select>
+                    </div>
+
+                    <div class="form-field mt-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" class="form-control"
+                            rows="5" maxlength="500"
+                            aria-describedby="charCount" required></textarea>
+
+                        <p id="charCount" class="text-end" aria-live="polite">
+                            0 / 500 characters
+                        </p>
+                    </div>
+
+                    <div class="form-field mt-3">
+                        <input type="checkbox" id="consent"
+                            class="check" required>
+                        <label for="consent">
+                            I agree to be contacted by The Social Table.
+                        </label>
+                    </div>
+
+                    <button type="submit"
+                        class="btn-solid theme-primary mt-4">
+                        Send Message →
+                    </button>
+
+                    <p id="confirmBox" class="mt-3" role="status"></p>
+
+                </form>
+            </section>
+        </div>
+
+        <div class="col-12 md:col-6">
+            <section class="contact-box">
+
+                <h2>The Social Table's</h2>
+
+                <h3>Email</h3>
+                <p>the_social_table2026@gmail.com</p>
+
+                <h3>Location</h3>
+                <p>The Social Building 465, Mississauga</p>
+
+                <h3>Instagram</h3>
+                <p>@the_social_table</p>
+
+            </section>
+        </div>
+
+    </div>
+</main>
+
+<footer class="site-footer">
+    <p>Bring everyone together and bond over food!</p>
+    <p>@ The Social Table</p>
+</footer>
+
+<script type="module" src="js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

@@ -418,3 +418,68 @@ main p {
 .event-details-grid dd {
     margin: 0;
 }
+
+
+.contact-page h1 {
+    text-align: center;
+    color: var(--magenta);
+    font-family: "Playfair Display", serif;
+    font-size: 48px;
+}
+
+.contact-intro {
+    text-align: center;
+    color: var(--magenta);
+    margin-bottom: 35px;
+}
+
+.contact-box {
+    background-color: var(--pink);
+    border-radius: var(--radius);
+    padding: 30px;
+    height: 100%;
+}
+
+.contact-box h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--magenta);
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.contact-box h3 {
+    font-family: "Itim", cursive;
+    font-size: 20px;
+    color: var(--magenta);
+    margin-top: 25px;
+}
+
+.contact-box label {
+    font-family: "Itim", cursive;
+}
+
+.contact-box .form-control {
+    background-color: var(--cream);
+    border-radius: 10px;
+}
+
+#charCount {
+    font-size: 12px;
+}
+
+.contact-box button {
+    font-family: "Itim", cursive;
+    border-radius: 20px;
+    background-color: var(--magenta);
+    color: white;
+}
+
+@media (max-width: 767px) {
+    .contact-page h1 {
+        font-size: 32px;
+    }
+
+    .contact-box {
+        padding: 20px;
+    }
+}
