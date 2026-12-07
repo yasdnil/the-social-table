@@ -1,5 +1,5 @@
 # the-social-table
-Culinary Experiences by Lindsay Abigail Karyadi and Celine Nehme (Two Food LOVERS!)
+Culinary Experiences by Lindsay Abigail Karyadi and Celine Nehme (Two Food LOVERS!) 
 
 ## theme
 Social Table is a culinary events website where our customers can find and explore upcoming workshops or events such as food festivals, cooking classes, competitions and social experiences. Our mission is to bring together people through food! Because who doesn't love food?!
@@ -18,8 +18,9 @@ Social Table is a culinary events website where our customers can find and explo
 - event regis preselection
 - localstorage for saved events and color pref
 
-### Image Credits
-### Event Photographs
+## Image Credits
+
+### Event Photograph with the source link
 
 - Ravioli from Scratch — https://cookingwithcocktailrings.com/wp-content/uploads/2022/10/Butternut-Squash-Ravioli-with-Brown-Butter-and-Sage-25-682x1024.jpg 
 - Sip & Paint Night — https://www.giftory.com/cdn/shop/files/wine-being-poured-at-wine-bar-97198948-f40f-4024-9a5f-8b2709d7698c_jpeg.jpg?v=1779369838 
@@ -50,3 +51,10 @@ Fonts obtained from Google Fonts:
 - Klee One
 - Kurale
 - Playfair Display
+
+## Code References and AI disclosure.
+The website was developed using our own Figma designs, CCT360 course lecture materials, lab exercises we did in class and Bootstrap 6 components.
+
+JS techniques were adapted from the Week 10 JavaScript lecture and Week 11 JavaScript lecture and walkthrough for the arrays, objects, functions and loops, dynamic card generation, dark mode toggle, saved events counter and filtering, DOM manipulation and event listeners, form validation and confirmation. 
+
+We used AI to help us with reorganizing the code to make readability better and reduce any repetition. 

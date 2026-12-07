@@ -307,18 +307,16 @@ main p {
     padding: var(--spacing);
 }
 
-.event-sidebar h2 {
-    font-family: "Klee One", cursive;
-    color: var(--magenta);
-    font-size: 24px;
-}
 
 .event-details-grid {
     display: grid;
     grid-template-columns: 1fr 2fr;
     gap: 15px;
     margin: 20px 0;
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
 }
+
 
 .event-details-grid dd {
     margin: 0;
@@ -390,7 +388,10 @@ main p {
 
 .site-footer p {
     margin: 5px 0;
+    font-family: "Itim", cursive;
+    font-weight: 400;
 }
+
 
 [data-bs-theme="dark"] {
     --pink: #482839;
@@ -519,7 +520,7 @@ summary:focus-visible {
         padding: 20px;
     }
 }
-/* Event detail page typography */
+
 
 .detail-page h2 {
     font-family: "Playfair Display", serif;
@@ -550,10 +551,6 @@ summary:focus-visible {
     color: var(--magenta);
 }
 
-.event-details-grid {
-    font-family: "Playfair Display", serif;
-    font-size: 14px;
-}
 
 .accordion-header {
     font-family: "Playfair Display", serif;
@@ -570,9 +567,4 @@ summary:focus-visible {
     font-family: "Itim", cursive;
     font-size: 14px;
     border-radius: var(--radius);
-}
-
-.site-footer p {
-    font-family: "Itim", cursive;
-    font-weight: 400;
 }
