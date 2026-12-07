@@ -341,6 +341,7 @@ main p {
     padding: 30px;
     height: 100%;
     overflow-wrap: break-word;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.2);
 }
 
 .contact-box h2 {
@@ -517,4 +518,61 @@ summary:focus-visible {
     .contact-box {
         padding: 20px;
     }
+}
+/* Event detail page typography */
+
+.detail-page h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.detail-page p,
+.detail-page li {
+    font-family: "Klee One", cursive;
+    font-size: 16px;
+}
+
+.detail-page > a {
+    font-family: "Itim", cursive;
+    font-size: 16px;
+    color: var(--magenta);
+    text-decoration: none;
+}
+
+.detail-page > a:hover {
+    text-decoration: underline;
+}
+
+.event-sidebar h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    color: var(--magenta);
+}
+
+.event-details-grid {
+    font-family: "Playfair Display", serif;
+    font-size: 14px;
+}
+
+.accordion-header {
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+}
+
+.accordion-body {
+    font-family: "Klee One", cursive;
+    font-size: 15px;
+}
+
+#readMoreBtn,
+#registerLink {
+    font-family: "Itim", cursive;
+    font-size: 14px;
+    border-radius: var(--radius);
+}
+
+.site-footer p {
+    font-family: "Itim", cursive;
+    font-weight: 400;
 }

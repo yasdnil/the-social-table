@@ -166,7 +166,6 @@ const eventTitle = document.querySelector("#eventTitle");
 if (eventTitle) {
     if (selectedEvent) {
         eventTitle.textContent = selectedEvent.title;
-        document.querySelector("#eventDescription").textContent = selectedEvent.description;
         document.querySelector("#eventOverview").textContent = selectedEvent.description;
         document.querySelector("#detailImage").src = selectedEvent.image;
         document.querySelector("#detailImage").alt = selectedEvent.title;
