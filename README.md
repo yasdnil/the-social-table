@@ -52,7 +52,7 @@ Fonts obtained from Google Fonts:
 - Kurale
 - Playfair Display
 
-## Code References and AI disclosure.
+## Code References and AI disclosure
 The website was developed using our own Figma designs, CCT360 course lecture materials, lab exercises we did in class and Bootstrap 6 components.
 
 JS techniques were adapted from the Week 10 JavaScript lecture and Week 11 JavaScript lecture and walkthrough for the arrays, objects, functions and loops, dynamic card generation, dark mode toggle, saved events counter and filtering, DOM manipulation and event listeners, form validation and confirmation. 
