@@ -1,5 +1,5 @@
 # the-social-table
-Culinary Experiences by Lindsay Abigail Karyadi and Celine Nehme
+Culinary Experiences by Lindsay Abigail Karyadi and Celine Nehme (Two Food LOVERS!)
 
 ## theme
 Social Table is a culinary events website where our customers can find and explore upcoming workshops or events such as food festivals, cooking classes, competitions and social experiences. Our mission is to bring together people through food! Because who doesn't love food?!
